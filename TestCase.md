@@ -1,7 +1,10 @@
 It's a part of [TestSuite](https://github.com/gorskip/testing-framework/wiki/Test-Suite)
 
 Consists of:
-* #### [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
+* name
+* tag
+* [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
+* [Expected](https://github.com/gorskip/testing-framework/wiki/Expected)
 
 ### Example:
 ```json
