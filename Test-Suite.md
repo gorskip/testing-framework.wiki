@@ -7,3 +7,4 @@
   "tests": []
 }
 ```
+#### [TestCase](https://github.com/gorskip/testing-framework/wiki/TestCase)
