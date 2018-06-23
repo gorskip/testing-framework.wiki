@@ -1,4 +1,4 @@
-### MockResponse
+### RestMock
 #### Example file:
 ```json
 [
@@ -24,4 +24,9 @@
     }
   }
 ]
+```
+#### Usage:
+```java
+RestMock restMock = new Mock("fileNameFromResource")
+                .restMock("mockName");
 ```
