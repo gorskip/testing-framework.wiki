@@ -1,4 +1,3 @@
-# Assertions
 ## VerifyIf
 ```java
 new VerifyIf()
