@@ -49,7 +49,7 @@ VerifyIf verifyIf = new VerifyIf.VerifyBuilder()
 ### Response:
 ```json
 {
-  "status": 201,
+  "status": 200,
   "headers": null,
   "body": {
     "name": "Mock response 2",
