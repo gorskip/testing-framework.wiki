@@ -6,5 +6,5 @@
 #### Mapper
 #### Custom Tests
 #### [Assertions](https://github.com/gorskip/testing-framework/wiki/Assertions)
-#### Mock
+#### [Mock](https://github.com/gorskip/testing-framework/wiki/Mock)
 #### Dependencies
