@@ -1,3 +1,4 @@
+It's a part of [Request](https://github.com/gorskip/testing-framework/wiki/Rest)
 #### GET example:
 ```json
 "request": {
