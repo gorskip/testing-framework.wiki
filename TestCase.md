@@ -4,14 +4,12 @@ Consists of:
 * name
 * tag
 * [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
-* mapper class
 
 ### Example:
 ```json
 {
       "name": "Get Something",
       "tag": "mytag",
-      "mapper": "MyResponseMapper",
       "rest": {
         "request" : {
           "method": "GET",
