@@ -1,3 +1,4 @@
+It's a part of [TestSuite](https://github.com/gorskip/testing-framework/wiki/Test-Suite)
 ```json
 {
       "name": "Get Something",
