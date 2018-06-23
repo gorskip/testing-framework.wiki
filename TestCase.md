@@ -4,7 +4,6 @@ Consists of:
 * name
 * tag
 * [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
-* [Expected](https://github.com/gorskip/testing-framework/wiki/Expected)
 
 ### Example:
 ```json
