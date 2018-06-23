@@ -1,7 +1,9 @@
 It's a part of [TestSuite](https://github.com/gorskip/testing-framework/wiki/Test-Suite)
+
 Consists of:
 * #### [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
 
+### Example:
 ```json
 {
       "name": "Get Something",
