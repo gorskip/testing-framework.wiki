@@ -11,7 +11,7 @@ Consists of:
 {
       "name": "Get Something",
       "tag": "mytag",
-      "mapper: "MyResponseMapper",
+      "mapper": "MyResponseMapper",
       "rest": {
         "request" : {
           "method": "GET",
