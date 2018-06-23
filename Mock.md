@@ -3,7 +3,7 @@
 ```json
 [
   {
-    "name": "equal_status_contains_body",
+    "name": "myFirstMock",
     "expected": {
       "status": 200,
       "headers": null,
@@ -28,5 +28,5 @@
 #### Usage:
 ```java
 RestMock restMock = new Mock("fileNameFromResource")
-                .restMock("mockName");
+                .restMock("myFirstMock");
 ```
