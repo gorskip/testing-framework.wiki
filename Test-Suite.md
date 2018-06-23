@@ -1,3 +1,7 @@
+Consists of:
+* name
+* Map of parameters
+* List of [TestCase](https://github.com/gorskip/testing-framework/wiki/TestCase)
 ```json
 {
   "name": "Name of suite",
@@ -7,4 +11,3 @@
   "tests": []
 }
 ```
-#### [TestCase](https://github.com/gorskip/testing-framework/wiki/TestCase)
