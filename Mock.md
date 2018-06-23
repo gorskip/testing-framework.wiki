@@ -29,4 +29,6 @@
 ```java
 RestMock restMock = new Mock("fileNameFromResource")
                 .restMock("myFirstMock");
+Response response = restMock.getResponse();
+Expected expected = restMock.getExpected();
 ```
