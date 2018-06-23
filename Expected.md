@@ -1,3 +1,4 @@
+It's a part of [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
 ### Example:
 ```json
 "expected": {
