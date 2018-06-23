@@ -14,7 +14,7 @@ Response<Employee> response = restClient.execute(request, Employee.class);
 Employee employee = response.getBody();
 ```
 ##### Employee class:
-Fast and easy custom mapping by using Lombok and Jackson
+Fast and easy custom mapping thanks to Lombok and Jackson
 ```java
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.Data;
