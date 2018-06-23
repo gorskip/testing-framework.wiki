@@ -1,7 +1,7 @@
 ```json
 {
       "name": "Get Something",
-      "tag": "get",
+      "tag": "mytag",
       "rest": {
         "request" : {
           "method": "GET",
