@@ -8,4 +8,4 @@
 #### Custom Tests
 #### [Assertions](https://github.com/gorskip/testing-framework/wiki/Assertions)
 #### [Mock](https://github.com/gorskip/testing-framework/wiki/Mock)
-#### Dependencies
+#### [Dependencies](https://github.com/gorskip/testing-framework/wiki/Dependencies)
