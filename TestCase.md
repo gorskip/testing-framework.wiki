@@ -4,6 +4,7 @@ Consists of:
 * name
 * tag
 * [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
+* [Mapper](https://github.com/gorskip/testing-framework/wiki/Mapper)
 
 ### Example:
 ```json
