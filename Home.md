@@ -1,6 +1,6 @@
 ### Components:
 #### [Configuration](https://github.com/gorskip/testing-framework/wiki/Configuration)
-#### TestRunner
+#### [TestRunner](https://github.com/gorskip/testing-framework/wiki/TestRunner)
 #### [RestClient](https://github.com/gorskip/testing-framework/wiki/RestClient)
 #### DbClient
 #### [Mapper](https://github.com/gorskip/testing-framework/wiki/Mapper)
