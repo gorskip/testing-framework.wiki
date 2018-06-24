@@ -8,7 +8,7 @@ Consists of:
 * headers 
 each value can be "EQAUL" or "CONTAIN" and:
 * withOrder
-boolean field which value determines if order in objected will be verified
+determines if order in response body will be verified
 
 If Type is not set default is used, see Example
 
