@@ -1,1 +1,2 @@
-Default mapper takes all fields of selected classes with annotation @Source
+* [@Source](https://github.com/gorskip/testing-framework/wiki/@Source)
+* [@Mapper](https://github.com/gorskip/testing-framework/wiki/@Mapper)
