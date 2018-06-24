@@ -4,6 +4,7 @@
 #### [RestClient](https://github.com/gorskip/testing-framework/wiki/RestClient)
 #### DbClient
 #### [Mapper](https://github.com/gorskip/testing-framework/wiki/Mapper)
+#### [JsonMapper](https://github.com/gorskip/testing-framework/wiki/JsonMapper)
 #### Custom Tests
 #### [Assertions](https://github.com/gorskip/testing-framework/wiki/Assertions)
 #### [Mock](https://github.com/gorskip/testing-framework/wiki/Mock)
