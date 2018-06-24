@@ -17,6 +17,7 @@ Verification of respone can be parametrized by:
   },
   "headers": {
     "Content-Type": "application/json;charset=UTF-8"
-  }
+  },
+  "type": {}
 }
 ```
