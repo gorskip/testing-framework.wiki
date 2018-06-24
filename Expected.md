@@ -1,4 +1,6 @@
 It's a part of [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
+Verification of respone can be parametrized by:
+[Type](https://github.com/gorskip/testing-framework/wiki/Type)
 ### Example:
 ```json
 "expected": {
