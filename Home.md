@@ -2,7 +2,7 @@
 1. Prepare test suite configuration file with your tests. [Here is example.](https://github.com/gorskip/testing-framework/wiki/Example-test-suite-configuration)
 2. Run command:
 ```
-testing-framework.jar your_test_suite_file.json
+java -jar testing-framework.jar your_test_suite_file.json
 ```
 ### Components:
 #### [Configuration](https://github.com/gorskip/testing-framework/wiki/Configuration)
