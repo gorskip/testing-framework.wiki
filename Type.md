@@ -6,8 +6,10 @@ Consists of:
 * status
 * body
 * headers 
+
 each value can be "EQAUL" or "CONTAIN" and:
 * withOrder
+
 determines if order in response body will be verified
 
 If Type is not set default is used, see Example
