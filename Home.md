@@ -7,6 +7,7 @@ java -jar testing-framework.jar your_test_suite_file.json
 ### Components:
 #### [Configuration](https://github.com/gorskip/testing-framework/wiki/Configuration)
 #### [TestRunner](https://github.com/gorskip/testing-framework/wiki/TestRunner)
+#### Reporter
 #### [RestClient](https://github.com/gorskip/testing-framework/wiki/RestClient)
 #### DbClient
 #### [Mapper](https://github.com/gorskip/testing-framework/wiki/Mapper)
