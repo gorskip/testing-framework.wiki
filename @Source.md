@@ -14,4 +14,4 @@ Field name in returned response body. If not set name of class field is taken.
 Column name in database respone. If not set name of class field is taken.
 ### mapper()
 Mapper name which is used to mapping database response to same class as response body.
-Check @Mapper
+Check [@Mapper](https://github.com/gorskip/testing-framework/wiki/@Mapper)
