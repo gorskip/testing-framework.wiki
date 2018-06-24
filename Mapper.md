@@ -1,0 +1,1 @@
+Default mapper takes all fields of selected classes with annotation @Source
