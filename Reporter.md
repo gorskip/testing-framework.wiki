@@ -1,8 +1,8 @@
 ### SoutReporter
 ```java
-TestRunner().addTestListener(new SoutReporter);
+TestRunner().addReporter(new SoutReporter);
 ```
 or:
 ```java
-new TestRunnerBuilder().addTestListener(new SoutReporter()).build();
+new TestRunnerBuilder().addReporter(new SoutReporter()).build();
 ```
