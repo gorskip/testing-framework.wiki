@@ -73,7 +73,7 @@ _name_ parameter value will be replaced with value from Test parameter _employee
   "department": ":departmentName"
 }
 ```
-_ department_ parameter value will be replaced with value from Rest parameter _departmentName_
+_department_ parameter value will be replaced with value from Rest parameter _departmentName_
 ```json
 "type": {
   "status": 201,
@@ -82,3 +82,4 @@ _ department_ parameter value will be replaced with value from Rest parameter _d
 }
 ```
 _body_ parameter value will be replaced with value from Rest TestSuite _bodyExpectedType_
+
