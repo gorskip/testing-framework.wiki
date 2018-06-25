@@ -1,4 +1,4 @@
-It's a part of [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
+It's a part of [Rest](https://github.com/gorskip/testing-framework/wiki/Rest) configuration
 
 Verification of respone can be parametrized by:
 [Type](https://github.com/gorskip/testing-framework/wiki/Type)
