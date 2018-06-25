@@ -57,7 +57,7 @@ Places where _:paramName_ is used will be replaced with value of param with name
 ```json
 "url": ":apiUrl/employee"
 ```
-_url_ parameter value will be replaced with value from TestSuite parameter _apiUrl_
+_:apiUrl_ will be replaced with value from TestSuite parameter _apiUrl_
 #####  Test parameter
 ```json
 "body": {
