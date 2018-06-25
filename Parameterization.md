@@ -1,5 +1,5 @@
 Test suite configuration can be parametrized with cascade parametrization.
-Each configuration sub-element takes value of local paramater, if its not exists parent's parameter is taken.
+Each configuration sub-element takes value of local paramater, if its not exists parent parameter value is taken.
 ### Example:
 #### Raw test suite configuration
 ```json
