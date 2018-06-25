@@ -1,6 +1,6 @@
 ### SoutReporter
 ```java
-TestRunner().addReporter(new SoutReporter);
+new TestRunner().addReporter(new SoutReporter);
 ```
 or:
 ```java
