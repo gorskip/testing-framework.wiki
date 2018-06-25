@@ -1,6 +1,6 @@
 It's a part of [Expected](https://github.com/gorskip/testing-framework/wiki/Expected) configuration
 
-Type determines what method will be used to verify fields of Excepted object
+Type determines what method will be used to verify fields of excepted object
 
 Consists of:
 * status
