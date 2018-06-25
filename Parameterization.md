@@ -81,5 +81,5 @@ _department_ parameter value will be replaced with value from Rest parameter _de
   "withOrder": false
 }
 ```
-_body_ parameter value will be replaced with value from Rest TestSuite _bodyExpectedType_
+_body_ parameter value will be replaced with value from Test parameter _bodyExpectedType_
 
