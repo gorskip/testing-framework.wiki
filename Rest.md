@@ -1,4 +1,4 @@
-It's a part of [TestCase](https://github.com/gorskip/testing-framework/wiki/TestCase)
+It's a part of [TestCase](https://github.com/gorskip/testing-framework/wiki/TestCase) configuration
 
 Consists of:
 * [Request](https://github.com/gorskip/testing-framework/wiki/Request)
