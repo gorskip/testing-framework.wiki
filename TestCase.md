@@ -1,4 +1,4 @@
-It's a part of [TestSuite](https://github.com/gorskip/testing-framework/wiki/Test-Suite)
+It's a part of [TestSuite](https://github.com/gorskip/testing-framework/wiki/Test-Suite) configuration
 
 Consists of:
 * name
