@@ -39,7 +39,7 @@ VerifyIf verifyIf = new VerifyIf.VerifyBuilder()
   "body": {
     "id": 1,
     "name": "Mock response",
-    "type": [
+    "foo": [
       {"array": [1, 2]},
       {"array": [3, 4]}
     ]
@@ -53,7 +53,7 @@ VerifyIf verifyIf = new VerifyIf.VerifyBuilder()
   "headers": null,
   "body": {
     "name": "Mock response 2",
-    "type": [
+    "foo": [
       {"array": [1, 2]},
       {"array": [4, 3]}
     ],
@@ -90,8 +90,8 @@ java.lang.AssertionError: Body: Response and Expected are not equal:
     "value" : "value"
   } ],
   "moved" : [ {
-    "from" : "/type/1/array/0",
-    "path" : "/type/1/array/1"
+    "from" : "/foo/1/array/0",
+    "path" : "/foo/1/array/1"
   } ]
 }
 ```
