@@ -57,7 +57,7 @@ Places where _:paramName_ is used will be replaced with value of param with name
 ```json
 "url": ":apiUrl/employee"
 ```
-_:apiUrl_ will be replaced with value from TestSuite parameter _apiUrl_
+_:apiUrl_ will be replaced with value from [TestSuite](https://github.com/gorskip/testing-framework/wiki/Test-Suite) parameter _apiUrl_
 #####  Test parameter
 ```json
 "body": {
@@ -65,7 +65,7 @@ _:apiUrl_ will be replaced with value from TestSuite parameter _apiUrl_
   "department": ":departmentName"
 }
 ```
-_name_ parameter value will be replaced with value from Test parameter _employeeName_
+_name_ parameter value will be replaced with value from [Test](https://github.com/gorskip/testing-framework/wiki/TestCase) parameter _employeeName_
 ##### Rest parameter
 ```json
 "body": {
@@ -73,7 +73,7 @@ _name_ parameter value will be replaced with value from Test parameter _employee
   "department": ":departmentName"
 }
 ```
-_department_ parameter value will be replaced with value from Rest parameter _departmentName_
+_department_ parameter value will be replaced with value from [Rest](https://github.com/gorskip/testing-framework/wiki/Rest) parameter _departmentName_
 ```json
 "type": {
   "status": 201,
@@ -81,7 +81,7 @@ _department_ parameter value will be replaced with value from Rest parameter _de
   "withOrder": false
 }
 ```
-_body_ parameter value will be replaced with value from Test parameter _bodyExpectedType_
+_body_ parameter value will be replaced with value from [Test](https://github.com/gorskip/testing-framework/wiki/TestCase) parameter _bodyExpectedType_
 
 ### Parametrized configuration result:
 ```json
