@@ -53,4 +53,13 @@ Places where _:paramName_ is used will be replaced with value of param with name
   ]
 }
 ```
+##### Suite parameter:
+```json
+"url": ":apiUrl/employee"
+```
+_url_ parameter value will be replaced with value from TestSuite parameter _apiUrl_
+#####  Test parameter
+_employeeName_ parameter value will be replaced with value from Test parameter _employeeName_
+##### Rest parameter
+_departmentName_ parameter value will be replaced with value from Rest parameter _departmentName_
 
