@@ -1,3 +1,4 @@
+### Execute [Request](https://github.com/gorskip/testing-framework/wiki/Request) and get response
 ```java
 RestClient restClient = new RestClientBuilder().build();
 Response response = restClient.execute(request);
