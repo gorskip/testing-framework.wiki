@@ -60,18 +60,18 @@ Places where _:paramName_ is used will be replaced with value of param with name
 _url_ parameter value will be replaced with value from TestSuite parameter _apiUrl_
 #####  Test parameter
 ```json
-"body":
-          {
-            "name": ":employeeName",
-          }
+"body": {
+  "name": ":employeeName",
+  "department": ":departmentName"
+}
 ```
 _employeeName_ parameter value will be replaced with value from Test parameter _employeeName_
 ##### Rest parameter
 ```json
-"body":
-          {
-            "department": ":departmentName"
-          }
+"body": {
+  "name": ":employeeName",
+  "department": ":departmentName"
+}
 ```
 _departmentName_ parameter value will be replaced with value from Rest parameter _departmentName_
 
