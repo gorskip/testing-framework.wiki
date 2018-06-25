@@ -65,7 +65,7 @@ _url_ parameter value will be replaced with value from TestSuite parameter _apiU
   "department": ":departmentName"
 }
 ```
-_employeeName_ parameter value will be replaced with value from Test parameter _employeeName_
+_name_ parameter value will be replaced with value from Test parameter _employeeName_
 ##### Rest parameter
 ```json
 "body": {
@@ -73,5 +73,12 @@ _employeeName_ parameter value will be replaced with value from Test parameter _
   "department": ":departmentName"
 }
 ```
-_departmentName_ parameter value will be replaced with value from Rest parameter _departmentName_
-
+_ department_ parameter value will be replaced with value from Rest parameter _departmentName_
+```json
+"type": {
+  "status": 201,
+  "body": ":bodyExpectedType",
+  "withOrder": false
+}
+```
+_body_ parameter value will be replaced with value from Rest TestSuite _bodyExpectedType_
