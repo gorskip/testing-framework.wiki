@@ -1,8 +1,8 @@
 Test suite configuration can be parametrized with cascade parametrization.
 Each configuration sub-element takes value of local paramater, if its not exists parent parameter value is taken.
 Places where _:paramName_ is used will be replaced with value of param with name: _paramName_
-### Example:
-#### Raw test suite configuration
+## Example:
+### Raw test suite configuration
 ```json
 {
   "name": "Name of suite",
@@ -83,7 +83,7 @@ _department_ parameter value will be replaced with value from Rest parameter _de
 ```
 _body_ parameter value will be replaced with value from Test parameter _bodyExpectedType_
 
-#### Parametrized configuration result:
+### Parametrized configuration result:
 ```json
 {
   "name": "Name of suite",
