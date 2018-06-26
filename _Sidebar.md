@@ -13,6 +13,7 @@
 * [Reporter](https://github.com/gorskip/testing-framework/wiki/Reporter)
 * [RestClient](https://github.com/gorskip/testing-framework/wiki/RestClient)
 * DbClient
+* Custom Tests
 * [Assertions](https://github.com/gorskip/testing-framework/wiki/Assertions)
 * [JsonMapper](https://github.com/gorskip/testing-framework/wiki/JsonMapper)
 * [Mock](https://github.com/gorskip/testing-framework/wiki/Mock)
