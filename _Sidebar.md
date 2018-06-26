@@ -9,10 +9,10 @@
          * Db
          * [Mapper](https://github.com/gorskip/testing-framework/wiki/Mapper)
    * [Parametrization](https://github.com/gorskip/testing-framework/wiki/Parameterization)
-* [TestRunner](https://github.com/gorskip/testing-framework/wiki/TestRunner)
 * [Reporter](https://github.com/gorskip/testing-framework/wiki/Reporter)
 * [RestClient](https://github.com/gorskip/testing-framework/wiki/RestClient)
 * DbClient
+* [TestRunner](https://github.com/gorskip/testing-framework/wiki/TestRunner)
 * Custom Tests
 * [Assertions](https://github.com/gorskip/testing-framework/wiki/Assertions)
 * [JsonMapper](https://github.com/gorskip/testing-framework/wiki/JsonMapper)
