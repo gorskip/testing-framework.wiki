@@ -1,10 +1,11 @@
-* Qucikstart
-* Configuration
+* [Quickstart](https://github.com/gorskip/testing-framework/wiki)
+* [Configuration](https://github.com/gorskip/testing-framework/wiki/Configuration)
    * TestSuite
-      * TestCase
-         * Rest
-         * Request
-         * Expected
-         * Type
+      * [TestCase](https://github.com/gorskip/testing-framework/wiki/TestCase)
+         * [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
+         * [Request](https://github.com/gorskip/testing-framework/wiki/Request)
+         * [Expected](https://github.com/gorskip/testing-framework/wiki/Expected)
+         * [Type](https://github.com/gorskip/testing-framework/wiki/Type)
          * Db
-   * Parametrization
+         * [Mapper](https://github.com/gorskip/testing-framework/wiki/Mapper)
+   * [Parametrization](https://github.com/gorskip/testing-framework/wiki/Parameterization)
