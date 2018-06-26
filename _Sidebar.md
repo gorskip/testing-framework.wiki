@@ -3,7 +3,8 @@
    * TestSuite
       * TestCase
          * Rest
-            * Request
-            * Expected
+         * Request
+         * Expected
+         * Type
          * Db
    * Parametrization
