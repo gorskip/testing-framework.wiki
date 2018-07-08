@@ -1,5 +1,5 @@
 ## Quickstart
-1. Prepare [story configuration](https://github.com/gorskip/testing-framework/wiki/Test-Suite) file with your tests. [Here is an example.](https://github.com/gorskip/testing-framework/wiki/Example-test-suite-configuration)
+1. Prepare [story configuration](https://github.com/gorskip/testing-framework/wiki/Story) file with your tests. [Here is an example.](https://github.com/gorskip/testing-framework/wiki/Example-test-suite-configuration)
 2. Run command:
 ```
 java -jar testing-framework.jar your_test_suite_file.json
