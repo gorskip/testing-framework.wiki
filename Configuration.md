@@ -1,4 +1,4 @@
-Example story configuration you can find [here](https://github.com/gorskip/testing-framework/wiki/Example-test-suite-configuration)
+Example story configuration you can find [here](https://github.com/gorskip/testing-framework/wiki/Example-story-configuration)
 
 #### [Story](https://github.com/gorskip/testing-framework/wiki/Story)
 
