@@ -1,6 +1,6 @@
 * [Quickstart](https://github.com/gorskip/testing-framework/wiki)
 * [Configuration](https://github.com/gorskip/testing-framework/wiki/Configuration)
-   * [TestSuite](https://github.com/gorskip/testing-framework/wiki/Test-Suite)
+   * [Story](https://github.com/gorskip/testing-framework/wiki/Test-Suite)
       * [TestCase](https://github.com/gorskip/testing-framework/wiki/TestCase)
          * [Rest](https://github.com/gorskip/testing-framework/wiki/Rest)
          * [Request](https://github.com/gorskip/testing-framework/wiki/Request)
