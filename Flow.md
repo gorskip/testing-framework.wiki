@@ -43,8 +43,9 @@ public void test(TestCase testCase) {
      Request request = new Request();
      request.setUrl("http://localhost:8090/employee");
      request.setMethod("GET");
-     RestResponse<List<Employee>> response = restClient.execute(request);
+     Response<List<Employee>> response = restClient.execute(request);
      assert response.getBody().size() == 2;
+
 }
 
 ```
