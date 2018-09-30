@@ -27,11 +27,11 @@ public class Employee {
 ```
 Test implementation
 ```java
-    @Test("Get all employees")
-    public void test(TestCase testCase) {
-        String query = "select * from employee";
-        List<Employee> dbResponse = dbClient.query(query, Employee.class);
-    }
+@Test("Get all employees")
+public void test(TestCase testCase) {
+    String query = "select * from employee";
+    List<Employee> dbResponse = dbClient.query(query, Employee.class);
+}
 
 
 ```
