@@ -25,7 +25,7 @@ public class Employee {
     private Double salary;
 }
 ```
-Test implementation
+Database Test implementation 
 ```java
 @Test("Get all employees")
 public void test(TestCase testCase) {
@@ -34,5 +34,17 @@ public void test(TestCase testCase) {
     assert employees.size() == 2;
 }
 
+```
+Rest Test implementation 
+```java
+@Test("Get all employees")
+public void test(TestCase testCase) {
+     
+     Request request = new Request();
+     request.setUrl("http://localhost:8090/employee");
+     request.setMethod("GET");
+     RestResponse<List<Employee>> response = restClient.execute(request);
+     assert response.getBody().size() == 2;
+}
 
 ```
