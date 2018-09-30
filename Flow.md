@@ -30,7 +30,8 @@ Test implementation
 @Test("Get all employees")
 public void test(TestCase testCase) {
     String query = "select * from employee";
-    List<Employee> dbResponse = dbClient.query(query, Employee.class);
+    List<Employee> employees = dbClient.query(query, Employee.class);
+    assert employees.size() == 2;
 }
 
 
