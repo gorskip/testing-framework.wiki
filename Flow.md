@@ -1,4 +1,5 @@
-`@Story("Employee module")
+```java
+@Story("Employee module")
 public class EmployeeTest extends TestStory {
 
     @Test("Get all employees")
