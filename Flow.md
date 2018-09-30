@@ -1,3 +1,4 @@
+Test
 ```java
 @Story("Employee module")
 public class EmployeeTest extends TestStory {
@@ -6,4 +7,20 @@ public class EmployeeTest extends TestStory {
     public void test(TestCase testCase) {
 
     }
-}`
+}```
+
+Entity
+
+```java
+@Data
+@EqualsAndHashCode
+public class Employee {
+
+    private Long id;
+
+    @Column(name = "EMPLOYEE_NAME")
+    private String name;
+
+    private Double salary;
+}```
+
