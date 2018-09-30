@@ -7,7 +7,8 @@ public class EmployeeTest extends TestStory {
     public void test(TestCase testCase) {
 
     }
-}```
+}
+```
 
 Entity
 
@@ -22,5 +23,6 @@ public class Employee {
     private String name;
 
     private Double salary;
-}```
+}
+```
 
