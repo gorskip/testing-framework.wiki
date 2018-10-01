@@ -14,7 +14,13 @@ Rest response:
    }
 ]
 ```
-
+Database query: select * from employee
+Database response:
+```java
+ID|EMPLOYEE_NAME|SALARY
+1 |"John Smith" |5000
+2 |"Mambo Jumbo"|9000
+```
 
 
 
