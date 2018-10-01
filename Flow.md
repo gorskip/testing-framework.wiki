@@ -144,7 +144,7 @@ public class EmployeeValidator extends Validator<Employee> {
 ```java
     @Override
     void validate(Employee entity) {
-        hasMinSize(entity.getName(), 5, "Employee name");
+        hasMinSize(entity.getName(), 15, "Employee name");
     }
 ```
 All methods:
