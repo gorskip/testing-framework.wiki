@@ -86,7 +86,7 @@ Test implementation:
 ```
 What is happening here?
 ```java
-@Test("Get all employees")
+    @Test("Get all employees")
     public void getEmployeesTest(TestCase testCase) throws SQLException {
         //verify(testCase, Employee.class);
 
@@ -116,10 +116,10 @@ What is happening here?
         //execute sql query and get results
         List<Employee> queryResult = dbClient().query(sql, Employee.class);
 
-        //verify if
+        //verify if rest response and databse response are the same
         assert restResponse.getBody().equals(queryResult);
 
-        //validate entity fields
+        //if Employee class has Validator validate entity fields
         validate(restResponse.getBody());
         validate(queryResult);
     }
