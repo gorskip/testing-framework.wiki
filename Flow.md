@@ -37,8 +37,33 @@ public class Employee {
     private Double salary;
 }
 ```
-
-Test
+Test definition
+```java
+{
+  "name": "Employee module",
+  "tests": [
+    {
+      "name": "Get all employees",
+      "rest": {
+        "request" : {
+          "method": "GET",
+          "url": "http://localhost:8090/employee",
+          "headers": {
+            "Accept": "application/json"
+          }
+        },
+        "expected": {
+          "status": 200
+        }
+      },
+      "db": {
+        "query": "select * from employee"
+      }
+    }
+  ]
+}
+```
+Test implementation
 ```java
 @Story("Employee module")
 public class EmployeeTest extends TestStory {
