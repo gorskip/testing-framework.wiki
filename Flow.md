@@ -88,7 +88,7 @@ What is happening here?
 ```java
     @Test("Get all employees")
     public void getEmployeesTest(TestCase testCase) throws SQLException {
-        //verify(testCase, Employee.class);
+        //verify(testCase, Employee.class) { =>
 
         //prepare data for rest request
         Rest rest = testCase.getRest();
@@ -106,7 +106,6 @@ What is happening here?
                 .status()
                 .and(expected)
                 .body()
-                .and()
                 .headers();
 
         //prepare data for db request
@@ -117,10 +116,10 @@ What is happening here?
         List<Employee> queryResult = dbClient().query(sql, Employee.class);
 
         //verify if rest response and databse response are the same
-        assert restResponse.getBody().equals(queryResult);
-
+        //uses Arrays.deepEquals
+        compare(restResponse, queryResult, Employee.class);
         //if Employee class has Validator validate entity fields
-        validate(restResponse.getBody());
+        validate(restResponse);
         validate(queryResult);
     }
 ```
