@@ -1,3 +1,26 @@
+Rest request: http://localhost:8090/employee
+Rest response:
+```
+[
+   {
+      "id": 1,
+      "name": "John Smith",
+      "salary": 5000
+   },
+   {
+      "id": 2,
+      "name": "Mambo Jumbo",
+      "salary": 9000
+   }
+]
+```
+
+
+
+
+
+
+
 Test
 ```java
 @Story("Employee module")
