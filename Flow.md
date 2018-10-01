@@ -81,7 +81,7 @@ Test implementation:
 
     @Test("Get all employees")
     public void getEmployeesTest(TestCase testCase) throws SQLException {
-        compare(testCase, Employee.class);
+         verify(testCase, Employee.class);
     }
 ```
 
