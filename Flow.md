@@ -85,42 +85,29 @@ Test implementation:
     }
 ```
 
-Entity
-
+Validation:
 ```java
 @Data
 @EqualsAndHashCode
+
+@Validator(name = EmployeeValidator.class)
 public class Employee {
-
-    private Long id;
-
-    @Column(name = "EMPLOYEE_NAME")
-    private String name;
-
-    private Double salary;
-}
 ```
-Database Test implementation 
+
 ```java
-@Test("Get all employees")
-public void test(TestCase testCase) {
-    String query = "select * from employee";
-    List<Employee> employees = dbClient.query(query, Employee.class);
-    assert employees.size() == 2;
-}
+public class EmployeeValidator extends Validator<Employee> {
 
+    @Override
+    void validate(Employee entity) {
+
+    }
+}
 ```
-Rest Test implementation 
 ```java
-@Test("Get all employees")
-public void test(TestCase testCase) {
-     
-     Request request = new Request();
-     request.setUrl("http://localhost:8090/employee");
-     request.setMethod("GET");
-     Response<List<Employee>> response = restClient.execute(request);
-     assert response.getBody().size() == 2;
-
-}
-
+    @Override
+    void validate(Employee entity) {
+        hasMinSize(entity.getName(), 5, "Employee name");
+    }
 ```
+All methods:
+![Validation methods](https://ibb.co/k95HuK)
