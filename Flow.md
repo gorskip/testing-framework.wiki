@@ -25,7 +25,7 @@ ID|EMPLOYEE_NAME|SALARY
 ```
 Create Entity
 ```java
-Data
+@Data
 @EqualsAndHashCode
 public class Employee {
 
@@ -65,14 +65,16 @@ Test definition
 ```
 Test implementation
 ```java
+
 @Story("Employee module")
-public class EmployeeTest extends TestStory {
+public class EmployeeTest extends StoryTest {
 
     @Test("Get all employees")
-    public void test(TestCase testCase) {
-
+    public void getEmployeesTest(TestCase testCase)  {
+       
     }
 }
+
 ```
 
 Entity
