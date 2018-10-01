@@ -150,3 +150,24 @@ public class EmployeeValidator extends Validator<Employee> {
 All methods:
 
 ![validation methods](https://image.ibb.co/iqCxuK/methods.jpg)
+
+Test result:
+```java
+Caused by: pl.pg.exception.AssertionException: [ {
+  "object" : "Employee(id=1, name=John Smith, salary=5000.0)",
+  "fieldValidationSummaries" : [ {
+    "fieldName" : "Employee name",
+    "validationType" : "MIN_SIZE",
+    "actual" : 10,
+    "expected" : 15
+  } ]
+}, {
+  "object" : "Employee(id=2, name=Mambo Jumbo, salary=9000.0)",
+  "fieldValidationSummaries" : [ {
+    "fieldName" : "Employee name",
+    "validationType" : "MIN_SIZE",
+    "actual" : 11,
+    "expected" : 15
+  } ]
+} ]
+```
