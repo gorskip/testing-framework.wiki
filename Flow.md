@@ -1,4 +1,5 @@
 Rest request: http://localhost:8090/employee
+
 Rest response:
 ```java
 [
@@ -13,10 +14,11 @@ Rest response:
       "salary": 9000
    }
 ]
-```
-Database query: select * from employee
+``` 
 Database response:
 ```java
+query: select * from employee
+
 ID|EMPLOYEE_NAME|SALARY
 1 |"John Smith" |5000
 2 |"Mambo Jumbo"|9000
