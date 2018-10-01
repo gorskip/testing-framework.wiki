@@ -110,4 +110,4 @@ public class EmployeeValidator extends Validator<Employee> {
     }
 ```
 All methods:
-![Validation methods](https://ibb.co/k95HuK)
+![validation methods](https://image.ibb.co/iqCxuK/methods.jpg)
