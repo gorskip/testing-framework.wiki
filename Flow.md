@@ -23,11 +23,20 @@ ID|EMPLOYEE_NAME|SALARY
 1 |"John Smith" |5000
 2 |"Mambo Jumbo"|9000
 ```
+Create Entity
+```java
+Data
+@EqualsAndHashCode
+public class Employee {
 
+    private Long id;
 
+    @Column(name = "EMPLOYEE_NAME")
+    private String name;
 
-
-
+    private Double salary;
+}
+```
 
 Test
 ```java
