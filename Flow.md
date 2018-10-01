@@ -63,7 +63,7 @@ Test definition
   ]
 }
 ```
-Test implementation
+Story implementation
 ```java
 
 @Story("Employee module")
@@ -75,6 +75,14 @@ public class EmployeeTest extends StoryTest {
     }
 }
 
+```
+Test implementation:
+```java
+
+    @Test("Get all employees")
+    public void getEmployeesTest(TestCase testCase) throws SQLException {
+        compare(testCase, Employee.class);
+    }
 ```
 
 Entity
