@@ -84,7 +84,46 @@ Test implementation:
          verify(testCase, Employee.class);
     }
 ```
+What is happening here?
+```java
+@Test("Get all employees")
+    public void getEmployeesTest(TestCase testCase) throws SQLException {
+        //verify(testCase, Employee.class);
 
+        //prepare data for rest request
+        Rest rest = testCase.getRest();
+        Request request = rest.getRequest();
+
+        //prepare expected data
+        Expected expected = rest.getExpected();
+
+        //execute request and get response
+        Response<List<Employee>> restResponse = restClient().execute(request);
+
+        //verify if giver response is as expected
+        new VerifyIf().given(restResponse)
+                .has(expected)
+                .status()
+                .and(expected)
+                .body()
+                .and()
+                .headers();
+
+        //prepare data for db request
+        Db db = testCase.getDb();
+        String sql = db.getQuery();
+
+        //execute sql query and get results
+        List<Employee> queryResult = dbClient().query(sql, Employee.class);
+
+        //verify if
+        assert restResponse.getBody().equals(queryResult);
+
+        //validate entity fields
+        validate(restResponse.getBody());
+        validate(queryResult);
+    }
+```
 Validation:
 ```java
 @Data
