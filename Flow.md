@@ -112,6 +112,7 @@ What does _verify_ method do?
                 .status()
                 .and(expected)
                 .body()
+                .and()
                 .headers();
 
         //prepare data for db request
