@@ -81,6 +81,7 @@ public class EmployeeTest extends StoryTest {
 
 ```
 ### Create Test implementation
+All you need to do is:
 ```java
 
     @Test("Get all employees")
