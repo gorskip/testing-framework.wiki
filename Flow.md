@@ -1,3 +1,5 @@
+## Rest application and database
+
 Rest request: http://localhost:8090/employee
 
 Rest response:
@@ -23,7 +25,9 @@ ID|EMPLOYEE_NAME|SALARY
 1 |"John Smith" |5000
 2 |"Mambo Jumbo"|9000
 ```
-Create Entity
+## Test preparation
+
+### Create Entity
 ```java
 @Data
 @EqualsAndHashCode
@@ -37,7 +41,7 @@ public class Employee {
     private Double salary;
 }
 ```
-Test definition
+### Create Test definition
 ```java
 {
   "name": "Employee module",
@@ -63,7 +67,7 @@ Test definition
   ]
 }
 ```
-Story implementation
+### Create Story implementation
 ```java
 
 @Story("Employee module")
@@ -76,7 +80,7 @@ public class EmployeeTest extends StoryTest {
 }
 
 ```
-Test implementation:
+### Create Test implementation
 ```java
 
     @Test("Get all employees")
@@ -84,7 +88,7 @@ Test implementation:
          verify(testCase, Employee.class);
     }
 ```
-What is happening here?
+What does _verify_ method do?
 ```java
     @Test("Get all employees")
     public void getEmployeesTest(TestCase testCase) throws SQLException {
@@ -123,7 +127,10 @@ What is happening here?
         validate(queryResult);
     }
 ```
-Validation:
+### Validation
+
+Create Validator and add to Employee class
+
 ```java
 @Data
 @EqualsAndHashCode
@@ -151,7 +158,7 @@ All methods:
 
 ![validation methods](https://image.ibb.co/iqCxuK/methods.jpg)
 
-Test result:
+### Test result
 ```java
 Caused by: pl.pg.exception.AssertionException: [ {
   "object" : "Employee(id=1, name=John Smith, salary=5000.0)",
