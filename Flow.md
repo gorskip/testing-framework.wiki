@@ -42,6 +42,7 @@ public class Employee {
 }
 ```
 ### Create Story definition
+See also [how to parametrize test data](https://github.com/gorskip/testing-framework/wiki/Parameterization)
 ```java
 {
   "name": "Employee module",
