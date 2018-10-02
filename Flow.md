@@ -41,7 +41,7 @@ public class Employee {
     private Double salary;
 }
 ```
-### Create Test definition
+### Create Story definition
 ```java
 {
   "name": "Employee module",
