@@ -1,4 +1,4 @@
-[Story configuration](https://github.com/gorskip/testing-framework/wiki/Test-Suite) supports cascade parametrization.
+[Story configuration](https://github.com/gorskip/testing-framework/wiki/Story) supports cascade parametrization.
 Each configuration sub-element takes value from local paramater, if it doesn't exist parent parameter value is taken.
 Places where _:paramName_ is used will be replaced with value of param with name: _paramName_
 ## Example:
